@@ -65,4 +65,4 @@ ATM_Project/
 
 ## 👨‍💻 Author
 
-**Piyush Khajuria**
+**Akshar Sharma**
